@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discover PKU | Amino Allies Village</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span> Amino Allies Village</div>
+      <p class="eyebrow">LEARNING CORNER / 01</p>
+      <h1>Discover PKU</h1>
+      <p class="subtitle">Small questions. Meaningful discoveries.</p>
+    </header>
+    <div class="content">
+      <noscript><p>JavaScript is needed to use this quiz. You can still read the educational sources below.</p></noscript>
+      <section id="welcome" aria-labelledby="welcome-title">
+        <div class="tag">Rare disorder knowledge quiz</div>
+        <h2 id="welcome-title">Ready to explore?</h2>
+        <p>Learn about phenylketonuria (PKU), from what it means to why early screening and ongoing care matter.</p>
+        <div class="facts"><span id="question-count">5 questions</span><span>About 3 minutes</span><span>No time limit</span></div>
+        <p class="muted">Choose an answer and read the explanation. It's okay if you don't know every answer!</p>
+        <button id="start" class="primary" type="button">Start learning <span aria-hidden="true">→</span></button>
+      </section>
+      <section id="quiz" hidden aria-labelledby="question-title">
+        <div class="progress-label"><span id="counter"></span><span id="progress-text"></span></div>
+        <progress id="progress" max="5" value="0" aria-label="Questions answered"></progress>
+        <form id="quiz-form">
+          <fieldset>
+            <legend id="question-title" tabindex="-1"></legend>
+            <p class="muted instruction" id="instruction">Select one answer, then check it.</p>
+            <div id="options" class="options" role="radiogroup" aria-labelledby="question-title" aria-describedby="instruction"></div>
+          </fieldset>
+          <button id="check" class="primary" type="submit">Check answer</button>
+          <p id="error" class="error" role="alert" hidden>Please select an answer first.</p>
+        </form>
+        <section id="feedback" class="feedback" hidden aria-labelledby="feedback-title">
+          <h3 id="feedback-title" tabindex="-1"></h3>
+          <p id="explanation"></p>
+        </section>
+        <button id="next" class="primary" type="button" hidden>Next question</button>
+        <button id="restart" class="text-button" type="button">Start over</button>
+      </section>
+      <section id="results" hidden aria-labelledby="results-title">
+        <div class="tag">Activity complete</div>
+        <h2 id="results-title" tabindex="-1">Great work!</h2>
+        <div class="score" id="score"></div>
+        <p id="result-message"></p>
+        <p>Every question is a chance to learn. Keep exploring the Village's PKU storefront or visit CanPKU+ for further resources.</p>
+        <button id="retry" class="primary" type="button">Try again</button>
+        <a class="resource-link" href="https://www.canpku.org/" target="_blank" rel="noopener noreferrer">Visit CanPKU+ (opens in a new tab) ↗</a>
+        <details id="review"><summary>Review the answers</summary><ol id="review-list"></ol></details>
+        <p class="muted">In FrameVR, close the overlay to return to the Village.</p>
+      </section>
+      <details class="sources">
+        <summary>Educational sources &amp; information</summary>
+        <p>This activity is for general education only, not medical advice. For individual questions, speak with your healthcare team.</p>
+        <ul>
+          <li><a href="https://medlineplus.gov/genetics/condition/phenylketonuria/" target="_blank" rel="noopener noreferrer">MedlinePlus Genetics — Phenylketonuria (new tab)</a></li>
+          <li><a href="https://www.newbornscreening.on.ca/en/results/screen-positive-results/disease-information/phenylketonuria-pku/" target="_blank" rel="noopener noreferrer">Newborn Screening Ontario — PKU (new tab)</a></li>
+        </ul>
+      </details>
+    </div>
+    <footer><strong>Prototype • Pending CanPKU+ educational review</strong><br>English draft · No accounts or saved quiz scores</footer>
+  </main>
+</body>
+</html>
